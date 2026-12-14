@@ -102,6 +102,7 @@ El proyecto permite organizar y analizar información de pacientes mediante herr
 ## 👨‍🏫 Autor
 ```bash
 Proyecto desarrollado aplicando conceptos de Big Data, Vs Code, Python, MongoDB y Jenkins.
- Ivan Campos 
+ Ivan Campos Acevedo
+ 
 Fecha: 14.12.2026
 ```
